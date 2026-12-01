@@ -272,12 +272,19 @@
       "description": "0x Swap API is a professional-grade DEX aggregation and smart order routing REST API for embedding crypto swaps in apps.",
       "logoURI": "https://static.kodiak.finance/ecosystem/logo/0x.png",
       "link": "https://0x.org"
+    },
+    {
+      "name": "PUNZI WARS",
+      "category": "Launchpad",
+      "description": "An on-chain game of 64 ownerless bonding-curve token markets, PUNZI-BERA among them.",
+      "logoURI": "https://static.kodiak.finance/ecosystem/logo/punziwars.png",
+      "link": "https://punzi.xyz"
     }
   ],
   "timestamp": "2026-02-05T00:00:00Z",
   "version": {
     "major": 1,
-    "minor": 5,
+    "minor": 6,
     "patch": 0
   }
 }
